@@ -48,7 +48,7 @@
     "eslint-plugin-prettier": "^5.5.7",
     "eslint-plugin-promise": ">=6.6.0",
     "eslint-plugin-standard": ">=4.1.0",
-    "eslint-plugin-vue": "^10.13.0",
+    "eslint-plugin-vue": "^10.14.0",
     "fs-extra": "^11.4.1",
     "http-proxy-middleware": "^4.2.2",
     "jsdom": "^31.3.0",
